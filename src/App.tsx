@@ -1,9 +1,14 @@
-import Likle from "./components/Like";
+import ExpandableText from "./components/ExpandableText";
 
 function App() {
   return (
     <div>
-      <Likle onClick={() => console.log("Like clicked!")} />
+      <ExpandableText maxChars={20}>
+        Este es un texto largo de prueba para verificar que el componente ExpandableText funciona correctamente al expandir y contraer.
+      </ExpandableText>
+      <ExpandableText>
+        Hello
+      </ExpandableText>
     </div>
   );
 }
